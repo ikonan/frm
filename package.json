@@ -1,5 +1,5 @@
 {
-  "name": "frm",
+  "name": "@iiko/frm",
   "version": "0.1.0",
   "description": "Flutter Repository Mirror — 一行命令切换 Flutter pub / SDK 镜像源",
   "bin": {
@@ -20,9 +20,20 @@
     "cli"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ikonan/frm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ikonan/frm/issues"
+  },
+  "homepage": "https://github.com/ikonan/frm#readme",
   "files": [
     "bin",
     "src",
     "README.md"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

@@ -1,14 +1,34 @@
 # frm — Flutter Repository Mirror
 
+[![npm version](https://img.shields.io/npm/v/@iiko/frm.svg)](https://www.npmjs.com/package/@iiko/frm)
+[![node](https://img.shields.io/node/v/@iiko/frm.svg)](https://www.npmjs.com/package/@iiko/frm)
+[![license](https://img.shields.io/npm/l/@iiko/frm.svg)](./LICENSE)
+
 一行命令切换 Flutter `pub` / SDK 镜像源。跨平台（Windows / macOS / Linux），零运行时依赖（仅 Node ≥ 14）。
 
 ## 安装
 
 ```bash
-# 全局安装
-npm install -g .
+# 全局安装（推荐）
+npm install -g @iiko/frm
 
-# 或直接运行
+# 或不安装直接试用
+npx @iiko/frm ls
+```
+
+> 包名是 scoped 的 `@iiko/frm`，但安装后可执行文件仍叫 `frm`。
+
+升级：
+
+```bash
+npm update -g @iiko/frm
+```
+
+从源码运行（开发用）：
+
+```bash
+git clone https://github.com/ikonan/frm.git
+cd frm
 node bin/frm.js <command>
 ```
 
@@ -78,3 +98,12 @@ frm rm myco
 - storage：`<storage>/flutter_infra_release/releases/releases_<os>.json` — Flutter 自己拉版本信息时打的真实路径
 
 只有 2xx 才算可用，自动跟随 301/302。这意味着结果反映的是**镜像对 Flutter 的真实可用性**，而不是单纯的 host 可达性。
+
+## 相关链接
+
+- npm：https://www.npmjs.com/package/@iiko/frm
+- 源码 / Issues：https://github.com/ikonan/frm
+
+## License
+
+MIT
