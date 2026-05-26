@@ -1,0 +1,28 @@
+{
+  "name": "frm",
+  "version": "0.1.0",
+  "description": "Flutter Repository Mirror — 一行命令切换 Flutter pub / SDK 镜像源",
+  "bin": {
+    "frm": "bin/frm.js"
+  },
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node bin/frm.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": [
+    "flutter",
+    "dart",
+    "pub",
+    "mirror",
+    "cli"
+  ],
+  "license": "MIT",
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ]
+}
